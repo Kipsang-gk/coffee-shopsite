@@ -1,9 +1,68 @@
 {
-  "posts": [
-    { "id": 1, "title": "json-server", "author": "typicode" }
+  "products": [
+    {
+      "id": "velvet-roast",
+      "name": "Velvet Roast",
+      "description": "Dark chocolate & toasted almond",
+      "origin": "Colombia",
+      "price": "Ksh.800"
+    },
+    {
+      "id": "morning-bloom",
+      "name": "Morning Bloom",
+      "description": "Citrus, honey & cacao",
+      "origin": "Ethiopia",
+      "price": "Ksh.2,500"
+    },
+    {
+      "id": "house-blend",
+      "name": "House Blend",
+      "description": "Caramel, fig & cocoa",
+      "origin": "Brazil",
+      "price": "Ksh.516"
+    },
+    {
+      "id": "night-owl",
+      "name": "Night Owl",
+      "description": "Molasses & deep cocoa",
+      "origin": "Sumatra",
+      "price": "Ksh.419"
+    },
+    {
+      "id": "golden-hour",
+      "name": "Golden Hour",
+      "description": "Apricot, maple & vanilla",
+      "origin": "Guatemala",
+      "price": "Ksh.2,000"
+    },
+    {
+      "id": "cloud-nine",
+      "name": "Cloud Nine",
+      "description": "Brown sugar & pear",
+      "origin": "Costa Rica",
+      "price": "Ksh.918"
+    },
+    {
+      "id": "cafe-classic",
+      "name": "Café Classic",
+      "description": "Hazelnut & milk chocolate",
+      "origin": "Mexico",
+      "price": "Ksh.1,117"
+    },
+    {
+      "id": "daybreak",
+      "name": "Daybreak",
+      "description": "Bergamot & bright citrus",
+      "origin": "Kenya",
+      "price": "Ksh.422"
+    },
+    {
+      "name": "Capuccino",
+      "description": "Fine, brown dust",
+      "origin": "Guatemala",
+      "price": "Ksh.2,500",
+      "id": "a1yHSXbgiWI"
+    }
   ],
-  "comments": [
-    { "id": 1, "body": "some comment", "postId": 1 }
-  ],
-  "profile": { "name": "typicode" }
+  "$schema": "./node_modules/json-server/schema.json"
 }
